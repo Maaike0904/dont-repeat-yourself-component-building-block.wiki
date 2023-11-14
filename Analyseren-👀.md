@@ -1,0 +1,2 @@
+We hebben eerst naar de website gekeken van SPATwater die we eerder hebben gemaakt. Hierin hebben we gekeken welke componenten we allemaal zouden kunnen maken. Vervolgens hebben we deze componenten verdeeld onder elkaar.
+![20231113_144453](https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/5704d341-9078-4073-9d38-9361ae7bab06)
