@@ -1,4 +1,3 @@
-## Toegankelijkheid
 In de context van websites en digitale technologieën verwijst toegankelijkheid vaak naar het creëren van online inhoud die begrijpelijk en bedienbaar is voor alle gebruikers, inclusief mensen met beperkingen zoals visuele, auditieve, motorische of cognitieve beperkingen.
 
 1. Leesbaarheid en begrijpelijkheid
