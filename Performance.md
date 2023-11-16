@@ -1,1 +1,3 @@
 Performance in de context van webontwikkeling verwijst naar de snelheid en efficiëntie waarmee een website of webapplicatie functioneert. Het is van cruciaal belang om een goede gebruikerservaring te bieden, omdat trage laadtijden en vertraagde respons op interacties de tevredenheid van gebruikers aanzienlijk kunnen verminderen. Performance is een breed concept en kan verschillende aspecten omvatten, zoals laadtijden, reactiesnelheid, gebruik van serverbronnen en optimalisatie van afbeeldingen en andere middelen.
+
+<img width="576" alt="Scherm­afbeelding 2023-11-16 om 22 58 47" src="https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/6413435d-05a5-40bf-a6ee-a058d5da7206">
