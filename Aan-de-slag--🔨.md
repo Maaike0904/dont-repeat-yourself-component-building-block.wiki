@@ -1,3 +1,9 @@
+## Componenten
+We hadden de code al in componenten verdeeld in de library. Dit heb ik precies zo overgenomen in mijn code.
+<img width="835" alt="Scherm­afbeelding 2023-11-16 om 20 45 43" src="https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/8224575c-9537-4119-a9af-92987b603412"> 
+Bij een component zit alle markup, styling en logica van een component op één plek.
+
+
 ## Oude code verbeteren
 Ik heb de oude code van onze SPATwater 2.0 website gekopieerd en in deze deeltaak geplakt.
 Voor mijn contactformulier heb ik de oude code van SPATwater 2.0 van het "contact" component gebruikt.
@@ -43,8 +49,12 @@ Dit heb ik verbeterd door onnodige classes aan te passen en een form element toe
 ```
 ## Progressive enhancement
 
+
 ## Toegankelijkheid
 
 ## Responsive design
 
 ## Performance
+
+# Inspirerende quote 
+"Frontend is een ambacht"
