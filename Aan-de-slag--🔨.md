@@ -52,7 +52,11 @@ Dit heb ik verbeterd door onnodige classes aan te passen en een form element toe
 
 ## Toegankelijkheid
 
+
 ## Responsive design
+Responsive design is een aanpak voor het ontwerpen en ontwikkelen van websites en webapplicaties die reageren op de grootte van het scherm waarop ze worden bekeken. Het hoofddoel van responsive design is om een optimale gebruikerservaring te bieden, of de gebruiker de website bekijkt op een desktopcomputer, een tablet, een smartphone of een ander apparaat.
+
+![Ontwerp zonder titel (2)](https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/751f4c00-280f-41b7-a66a-3ceee52bbf19)
 
 ## Performance
 
