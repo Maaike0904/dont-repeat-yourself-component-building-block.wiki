@@ -1,2 +1,1 @@
-## Progressive enhancement
 Progressive Enhancement is een webdesign- en ontwikkelingsbenadering die zich richt op het creëren van basisfunctionaliteit die toegankelijk is voor alle gebruikers, ongeacht hun apparaat of browser, en vervolgens geleidelijk geavanceerdere functies toevoegt voor gebruikers met modernere browsers of apparaten. Het idee is om een basisniveau van toegankelijkheid en functionaliteit te bieden en dit vervolgens te verbeteren voor gebruikers met meer geavanceerde technologieën.
