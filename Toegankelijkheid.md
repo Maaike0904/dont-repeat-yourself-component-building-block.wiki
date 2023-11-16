@@ -5,7 +5,7 @@ In de context van websites en digitale technologieën verwijst toegankelijkheid 
 <br>_Het zorgen voor duidelijke en begrijpelijke taal en inhoud op websites._
 
 `Ik heb weinig, maar wel duidelijke taal gebruikt voor het contactformulier. Hierdoor weet je precies wat je moet invullen, en de verstuur button is duidelijk in beeld`
-<img width="315" alt="Scherm­afbeelding 2023-11-16 om 21 57 40" src="https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/78d41271-cfea-44e2-b604-40fcbadfc713">
+<br><img width="315" alt="Scherm­afbeelding 2023-11-16 om 21 57 40" src="https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/78d41271-cfea-44e2-b604-40fcbadfc713">
 
 2. Navigeerbaarheid
 <br>_Het ontwerpen van intuïtieve en gemakkelijk te navigeren gebruikersinterfaces, zodat gebruikers snel en efficiënt door de inhoud kunnen bewegen._
