@@ -6,3 +6,8 @@ Door het maken van een morphological chart kun je nieuwe ideeën genereren. Zo k
 ## Elementen combineren
 
 ## Breakdown schets
+
+## Figma ontwerp
+In Figma heb ik de schets nog nagemaakt om te kijken of het echt zou werken als ik de sectie zo in zou delen. 
+<img width="539" alt="Scherm­afbeelding 2023-11-16 om 22 53 26" src="https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/50adf3c6-0e27-43d2-8c0b-f5fdc4f467b8">
+
