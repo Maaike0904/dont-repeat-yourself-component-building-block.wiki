@@ -1,0 +1,42 @@
+## Oude code verbeteren
+Ik heb de oude code van onze SPATwater 2.0 website gekopieerd en in deze deeltaak geplakt.
+Voor mijn contactformulier heb ik de oude code van SPATwater 2.0 van het "contact" component gebruikt.
+
+<br>Dit is de _**oude**_ (HTML) code van het contact component
+```<section class="contact section" id="experience">
+  <div class="contact-container container grid">
+    <div class="contact-data">
+      <div class="contact-text">
+        <h2>We houden van korte lijntjes, jij toch ook?</h2>
+        <h2>Kom met ons in gesprek!</h2>
+        <span class="send-us">Stuur ons een mail</span>
+      </div>
+      <p class="mail-text"><strong>info@spatwater.nl</strong></p>
+    </div>
+  </div>
+</section>
+```
+Dit heb ik verbeterd door onnodige classes aan te passen en een form element toe te voegen. Dit heb ik namelijk nodig voor het contactformulier. Dit is de _**nieuwe**_ code:
+```<section class="contact section" id="experience">
+  <h2>Contact<h2>
+  <p>Voel je vrij om contact met ons op te nemen</p>
+
+<div class="main-container">
+  <div class="child-container">
+
+<form action="#" method="post">
+        <label for="name">Naam</label>
+        <input type="text" id="name" name="name" required placeholder="Jan dekkers">
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" required placeholder="Jandekkers@hotmail.com">
+
+        <label for="message">Notitie</label>
+        <textarea id="message" name="message" rows="2" required placeholder="Opmerking..."></textarea>
+        <button type="submit">Verstuur</button>
+    </form>
+  <img src="assets/tree.png">
+</div>
+</div>
+</section>
+```
