@@ -1,0 +1,2 @@
+## Responsive design
+Responsive design is een aanpak voor het ontwerpen en ontwikkelen van websites en webapplicaties die reageren op de grootte van het scherm waarop ze worden bekeken. Het hoofddoel van responsive design is om een optimale gebruikerservaring te bieden, ongeacht of de gebruiker de website bekijkt op een desktopcomputer, een tablet, een smartphone of een ander apparaat.
