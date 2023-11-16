@@ -15,6 +15,7 @@ Voor mijn contactformulier heb ik de oude code van SPATwater 2.0 van het "contac
     </div>
   </div>
 </section>
+
 ```
 Dit heb ik verbeterd door onnodige classes aan te passen en een form element toe te voegen. Dit heb ik namelijk nodig voor het contactformulier. Dit is de _**nieuwe**_ code:
 ```<section class="contact section" id="experience">
