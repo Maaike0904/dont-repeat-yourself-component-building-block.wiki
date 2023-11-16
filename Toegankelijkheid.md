@@ -36,6 +36,14 @@ En voor de buttons deze kleur:
 Dit heb ik in mijn code in de root aangepast. Dit zorgt wel voor een hele andere uitstraling van de website, maar het is wel beter voor de toegankelijkheid.
 <br><img width="444" alt="Scherm­afbeelding 2023-11-16 om 22 34 24" src="https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/ead75b25-dbfd-4a5e-aa1e-e2d856b7fbaf">
 
+```:root {
+    --spat: #335566;
+    --lg-bg: #fafafa;
+    --green: #258330;
+    --darkblue: #384b61;
+  }
+```
+
 > 4. Interactie zonder muis
 <br>_Het mogelijk maken van interactie met websites zonder het gebruik van een muis, waardoor mensen met motorische beperkingen ook effectief kunnen navigeren._
 
