@@ -47,34 +47,3 @@ Dit heb ik verbeterd door onnodige classes aan te passen en een form element toe
 </div>
 </section>
 ```
-## Progressive enhancement
-
-
-## Toegankelijkheid
-In de context van websites en digitale technologieën verwijst toegankelijkheid vaak naar het creëren van online inhoud die begrijpelijk en bedienbaar is voor alle gebruikers, inclusief mensen met beperkingen zoals visuele, auditieve, motorische of cognitieve beperkingen.
-
-1. Leesbaarheid en begrijpelijkheid
-<br>_Het zorgen voor duidelijke en begrijpelijke taal en inhoud op websites._
-
-2. Navigeerbaarheid
-<br>_Het ontwerpen van intuïtieve en gemakkelijk te navigeren gebruikersinterfaces, zodat gebruikers snel en efficiënt door de inhoud kunnen bewegen._
-
-3. Samengang met hulpmiddelen
-<br>_Het waarborgen dat websites en applicaties in verbinding staan met hulpmiddelen zoals schermlezers, brailleleesregels en andere technologische ondersteuningen die mensen met beperkingen gebruiken._
-
-4. Contrast en visuele elementen
-<br>_Het bieden van voldoende contrast tussen tekst en achtergrond, evenals het gebruik van alternatieve tekst voor afbeeldingen, om ervoor te zorgen dat de inhoud begrijpelijk is voor mensen met visuele beperkingen._
-
-5. Interactie zonder muis
-<br>_Het mogelijk maken van interactie met websites zonder het gebruik van een muis, waardoor mensen met motorische beperkingen ook effectief kunnen navigeren._
-
-
-## Responsive design
-Responsive design is een aanpak voor het ontwerpen en ontwikkelen van websites en webapplicaties die reageren op de grootte van het scherm waarop ze worden bekeken. Het hoofddoel van responsive design is om een optimale gebruikerservaring te bieden, of de gebruiker de website bekijkt op een desktopcomputer, een tablet, een smartphone of een ander apparaat.
-
-![Ontwerp zonder titel (2)](https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/751f4c00-280f-41b7-a66a-3ceee52bbf19)
-
-## Performance
-
-# Inspirerende quote 
-"Frontend is een ambacht"
