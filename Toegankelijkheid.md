@@ -15,6 +15,8 @@ Doordat de invoervelden onder elkaar staan word je er makkelijk doorheen genavig
 > 3. Contrast en visuele elementen
 <br>_Het bieden van voldoende contrast tussen tekst en achtergrond, evenals het gebruik van alternatieve tekst voor afbeeldingen, om ervoor te zorgen dat de inhoud begrijpelijk is voor mensen met visuele beperkingen._
 
+Door de active state met een donkere rand te maken kun je duidelijk zien waar je je bevind.
+
 Bij de accessibility check kwam er uit de test dat voornamelijk de titels en de buttons niet genoeg contrast hebben met de achtergrond.`
 <br><img width="652" alt="Scherm­afbeelding 2023-11-16 om 21 55 44" src="https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/6d22b373-3a12-43a5-8476-d28b6ab4a36b">
 <br><img width="653" alt="Scherm­afbeelding 2023-11-16 om 21 56 49" src="https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/17262160-524d-4753-bd42-136000b0f243">
