@@ -21,19 +21,20 @@ Bij de accessibility check kwam er uit de test dat voornamelijk de titels en de 
 
 Ik heb op [WebAIM](https://webaim.org/resources/contrastchecker/) een contrast checker uitgevoerd van de h2's en de kleur van de buttons tegen de achtergrond.
 Dit is de contrast ratio van de kopjes:
-<img width="607" alt="Scherm­afbeelding 2023-11-16 om 22 22 16" src="https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/ec670ffc-3546-47cb-bee9-9a98d6523955">
+<br><img width="607" alt="Scherm­afbeelding 2023-11-16 om 22 22 16" src="https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/ec670ffc-3546-47cb-bee9-9a98d6523955">
 
 Dit is de contrast ratio van de buttons:
 <br><img width="586" alt="Scherm­afbeelding 2023-11-16 om 22 25 13" src="https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/4098bc69-6cbf-42a5-9b15-227549a2bbb9">
 
 Hierna heb ik gekeken wat voor kleuren er nodig zijn om wel te slagen voor de test. Dit heb ik gedaan door aan de "Lightness" hendel te trekken.
 Dit is voor de kopjes deze kleur:
-<img width="733" alt="Scherm­afbeelding 2023-11-16 om 22 30 05" src="https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/d7661fd2-96ec-4555-a360-bb40b125806b">
+<br><img width="733" alt="Scherm­afbeelding 2023-11-16 om 22 30 05" src="https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/d7661fd2-96ec-4555-a360-bb40b125806b">
 
 En voor de buttons deze kleur:
-<img width="724" alt="Scherm­afbeelding 2023-11-16 om 22 31 51" src="https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/81d5b695-7cc8-4388-b5ab-861688d860b3">
+<br><img width="724" alt="Scherm­afbeelding 2023-11-16 om 22 31 51" src="https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/81d5b695-7cc8-4388-b5ab-861688d860b3">
 
 Dit heb ik in mijn code in de root aangepast. Dit zorgt wel voor een hele andere uitstraling van de website, maar het is wel beter voor de toegankelijkheid.
+<br><img width="444" alt="Scherm­afbeelding 2023-11-16 om 22 34 24" src="https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/ead75b25-dbfd-4a5e-aa1e-e2d856b7fbaf">
 
 
 > 4. Interactie zonder muis
