@@ -22,8 +22,9 @@ In de context van websites en digitale technologieën verwijst toegankelijkheid 
 4. Interactie zonder muis
 <br>_Het mogelijk maken van interactie met websites zonder het gebruik van een muis, waardoor mensen met motorische beperkingen ook effectief kunnen navigeren._
 
-> In onderstaande video is goed te zien dat je met de tab door het contactformulier kunt gaan en dat je door middel van de enter nop op de verstuur button het formulier kunt versturen.
-> https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/041ad981-d7a2-41c1-b7a7-80fe3e0b6da5
+> In onderstaande video en foto is goed te zien dat je met de tab door het contactformulier kunt gaan en dat je door middel van de enter nop op de verstuur button het formulier kunt versturen.
+> <br>https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/041ad981-d7a2-41c1-b7a7-80fe3e0b6da5
+> <br> <img width="581" alt="Scherm­afbeelding 2023-11-16 om 22 06 56" src="https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/d3ab647a-c96e-4430-a277-f757f198d844">
 
 
 
