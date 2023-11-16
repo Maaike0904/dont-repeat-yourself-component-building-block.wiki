@@ -41,3 +41,10 @@ Dit heb ik verbeterd door onnodige classes aan te passen en een form element toe
 </div>
 </section>
 ```
+## Progressive enhancement
+
+## Toegankelijkheid
+
+## Responsive design
+
+## Performance
