@@ -4,8 +4,11 @@ Ik heb voor het contactformulier een morphological chart gemaakt. Hierin heb ik 
 Door het maken van een morphological chart kun je nieuwe ideeën genereren. Zo kun je veel verschillende elementen met elkaar combineren.
 
 ## Elementen combineren
+![WhatsApp Image 2023-11-17 at 10 02 07](https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/a664e039-aceb-49be-90dc-bde1929fbc46)
 
-## Breakdown schets
+## Breakdo
+![WhatsApp Image 2023-11-17 at 10 02 06](https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/53bbcf8a-9589-46d3-94eb-f04bf1475b6e)
+wn schets
 
 ## Figma ontwerp
 In Figma heb ik de schets nog nagemaakt om te kijken of het echt zou werken als ik de sectie zo in zou delen. 
