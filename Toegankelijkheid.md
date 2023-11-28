@@ -53,5 +53,9 @@ In onderstaande video en foto is goed te zien dat je met de tab door het contact
 <br>https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/041ad981-d7a2-41c1-b7a7-80fe3e0b6da5
 <br> <img width="581" alt="Scherm­afbeelding 2023-11-16 om 22 06 56" src="https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/d3ab647a-c96e-4430-a277-f757f198d844">
 
+* Test alleen contact sectie
+<img width="518" alt="Scherm­afbeelding 2023-11-28 om 22 21 50" src="https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/42ee1098-afa4-48e7-b989-8637b320e904">
+
+
 
 
