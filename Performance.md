@@ -7,4 +7,4 @@ Performance in de context van webontwikkeling verwijst naar de snelheid en effic
 
 Ik heb hierna een test uitgevoerd voor alleen mijn contact component.
 Hier kwam een performance score uit van 99%
-<img width="620" alt="Scherm­afbeelding 2023-11-28 om 22 15 08" src="https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/f0697dcd-5531-4d78-a20a-36d3883785e1">
+<br><img width="620" alt="Scherm­afbeelding 2023-11-28 om 22 15 08" src="https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/f0697dcd-5531-4d78-a20a-36d3883785e1">
