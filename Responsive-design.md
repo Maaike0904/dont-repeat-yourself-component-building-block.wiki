@@ -36,3 +36,7 @@ input, textarea {
 ```
 
 ![Ontwerp zonder titel (2)](https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/53b20702-3173-4708-ad19-46729d6e2e78)
+
+### Mobiel test
+![WhatsApp Image 2023-11-28 at 22 51 53](https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/b1a6c4c4-3348-44ac-9d5f-5d861ecd33d3)
+
