@@ -1,7 +1,8 @@
 Responsive design is een aanpak voor het ontwerpen en ontwikkelen van websites en webapplicaties die reageren op de grootte van het scherm waarop ze worden bekeken. Het hoofddoel van responsive design is om een optimale gebruikerservaring te bieden, ongeacht of de gebruiker de website bekijkt op een desktopcomputer, een tablet, een smartphone of een ander apparaat.
 
 Door gebruik te maken van container queries heb ik het formulier en de afbeelding naast elkaar gezet:
-```.main-container {
+```CSS
+.main-container {
   container: card / inline-size;
 }
 
@@ -22,7 +23,8 @@ img{
 ```
 
 Daarnaast heb ik door mediaqueries te gebruiken de invoervelden kleiner gemaakt en de padding aan de linkerkant aangepast naar het formaat van het scherm:
-```@media (max-width: 500px){
+```CSS
+@media (max-width: 500px){
 .contact {
   padding: 4rem 2rem;
   height: auto;
