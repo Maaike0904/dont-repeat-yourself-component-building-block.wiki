@@ -1,5 +1,5 @@
 In de context van websites en digitale technologieën verwijst toegankelijkheid vaak naar het creëren van online inhoud die begrijpelijk en bedienbaar is voor alle gebruikers, inclusief mensen met beperkingen zoals visuele, auditieve, motorische of cognitieve beperkingen.
-<img width="700" alt="Scherm­afbeelding 2023-11-16 om 21 54 41" src="https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/9ee0d42e-4d0e-4453-9373-9e22726c3240">
+<br><img width="700" alt="Scherm­afbeelding 2023-11-16 om 21 54 41" src="https://github.com/Maaike0904/dont-repeat-yourself-component-building-block/assets/112861144/9ee0d42e-4d0e-4453-9373-9e22726c3240">
 
 > 1. Leesbaarheid en begrijpelijkheid
 <br>_Het zorgen voor duidelijke en begrijpelijke taal en inhoud op websites._
